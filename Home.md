@@ -7,7 +7,6 @@ The website itself is built using as many frameworks as possible to maximize my 
 
 ***
 
-
 Here is some information pertaining to the project at the moment
 
 ### Back-End Frame Works & Programming Languages
@@ -21,3 +20,5 @@ Here is some information pertaining to the project at the moment
 **Error Reporting & Testing**
 * **Pytest  (Testing)**
 * **Sentry (Error Reporting)**
+
+
